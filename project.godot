@@ -10,18 +10,20 @@ config_version=5
 
 [application]
 
-config/name="New Game Project"
-config/features=PackedStringArray("4.8", "Forward Plus")
+config/name="tet-rs"
+run/main_scene="uid://bq0fmb7qsbpah"
+config/features=PackedStringArray("4.8", "C#", "Forward Plus")
 config/icon="res://icon.svg"
 
 [display]
 
+window/size/viewport_width=1280
+window/size/viewport_height=720
 window/stretch/mode="canvas_items"
-window/stretch/aspect="expand"
 
 [dotnet]
 
-project/assembly_name="New Game Project"
+project/assembly_name="TetRs"
 
 [gui]
 
